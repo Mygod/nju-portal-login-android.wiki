@@ -1,1 +1,1 @@
-TODO
+[Submit an issue](https://github.com/Mygod/nju-portal-login-android/issues)

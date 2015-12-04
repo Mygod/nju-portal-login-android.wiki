@@ -1,4 +1,4 @@
-Reloginning is when the app logout, login again after 2s (due to poor implementation of the portal server), then wait for the specified time. This feature is enabled only when the delay is >0 and you've logged in with this app so you will need to click `Login` after enabling this feature/installing a new version to enable this feature.
+Reloginning is when the app logout, login again after 2s (due to poor implementation of the portal server), then wait for the specified time before repeating this procedure again. This feature is enabled only when the delay is >0 and you've logged in with this app so you will need to click `Login` after enabling this feature/installing a new version to enable this feature.
 
 The following content is for `学生标准计时服务` only. If you are using another service, please [contribute by replying to this issue](https://github.com/Mygod/nju-portal-login-android/issues/6). Your help will be greatly appreciated. :smile:
 

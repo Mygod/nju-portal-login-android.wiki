@@ -1,4 +1,4 @@
-Reloginning is when the app logout, login again after 2s (due to poor implementation of the portal server), then wait for the specified time before repeating this procedure again. This feature is enabled only when the delay is >0 and you've logged in with this app so you will need to click `Login` after enabling this feature/installing a new version to enable this feature.
+Reloginning is a **experimental** feature that is only available on version 1.3 and up. It is when the app logout, login again after 2s (due to poor implementation of the portal server), then wait for the specified time before repeating this procedure again. This feature is enabled only when the delay is >0 and you've logged in with this app so you will need to click `Login` after enabling this feature/installing a new version to enable this feature.
 
 The following content is for `学生标准计时服务` only. If you are using another service, please [contribute by replying to this issue](https://github.com/Mygod/nju-portal-login-android/issues/6). Your help will be greatly appreciated. :smile:
 
@@ -16,7 +16,7 @@ By setting relogin delay to `~27000ms` (you may need to adjust this value by exp
 Normally `27272ms` will do. If you found there are a lot of `00:00:30` `00:00:31` etc. in your log, try reducing the delay.
 
 ## Get more online time for showing off**
-Since every 30s remained will be counted as 3min, you can get a **6x speed boost** by setting relogin delay to `29000ms`-`30000ms`. I personally set it to `29876ms` just for fun.
+Since every 30s remained will be counted as 3min, you can **get a 6X SPEED BOOST for FREE** by setting relogin delay to `29000ms`-`30000ms`. I personally set it to `29876ms` just for fun.
 
 **Showing off is bad, mkay? Don't show off, mmkay? You make people feel bad, mmmkay?
 

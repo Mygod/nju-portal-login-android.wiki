@@ -2,14 +2,7 @@
 Enable bound connections if available, enter Username and Password, and enjoy. :-D
 
 ## I need to enter my Username and Password? Is that secure?
-Your user information will NEVER be shared with anyone by this app or uploaded to anywhere except the portal servers to log in.
-
-However that doesn't mean your user information is secure. The current portal server uses HTTP connection to handle incoming login requests. So it's totally possible that this app will leak your username and password automatically if someone MITM attacks. However we believe that doesn't occur often. So to minimize its damage...
-
->**ALWAYS USE A UNIQUE PASSWORD FOR LOGGING IN.**
-
-And when someone has stolen your account, just go to [Network Information Center](tel:02589683791) to reset your
-password. :wink:
+No personal or private information about you or your device is collected or transmitted by this app. Your password is secure as long as you enable CHAP encryption and you don't grant root access to harmful apps.
 
 ## What's relogin delay?
 See [this article](Relogin-delay-(experimental)).

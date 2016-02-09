@@ -16,7 +16,7 @@ By setting relogin delay to `~7000ms` (you may need to adjust this value by expe
 Normally `7272ms` will do. If you found there are a lot of `00:00:30` `00:00:31` etc. in your log, try reducing the delay.
 
 ## Get more online time for showing off**
-Since every 30s remained will be counted as 3min, you can **get a 6X SPEED BOOST for FREE** by setting relogin delay to `9000ms`-`10000ms`. I personally set it to `9876ms` just for fun.
+Since every 30s remained will be counted as 3min, you can **get a 18X SPEED BOOST for FREE** by setting relogin delay to `9000ms`-`10000ms`. I personally set it to `9876ms` just for fun.
 
 **Showing off is bad, mkay? Don't show off, mmkay? You make people feel bad, mmmkay?
 

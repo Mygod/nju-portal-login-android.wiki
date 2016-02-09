@@ -1,3 +1,7 @@
+**UPDATE:** This feature has been removed. How billing works has changed. Now you will be charged within 10 seconds. And experiments show that using this feature tends to waste more money than not using it. And thus we decided to remove it. However you can still switch to old versions (2.1.2 and before) to try it out.
+
+===
+
 Reloginning is a **experimental** feature that is only available on version 1.3 and up. It is when the app logout, login again after 2s (due to poor implementation of the portal server), then wait for the specified time before repeating this procedure again. This feature is enabled only when the delay is >0 and you've logged in with this app so you will need to click `Login` after enabling this feature/installing a new version to enable this feature.
 
 The following content is for `学生标准计时服务` only. If you are using another service, please [contribute by replying to this issue](https://github.com/Mygod/nju-portal-login-android/issues/6). Your help will be greatly appreciated. :smile:
